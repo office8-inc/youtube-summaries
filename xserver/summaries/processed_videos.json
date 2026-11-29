@@ -1312,7 +1312,12 @@
     "uClZwJ-BoSc",
     "6kadyV1GkcE",
     "KE_xHfeuclo",
-    "bnNXIUdqnt0"
+    "bnNXIUdqnt0",
+    "xN2_t4vYS4g",
+    "xKoam2fDIrg",
+    "dIwBMXV33n0",
+    "HzccUP87u6s",
+    "eD5SUj5qqgI"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9190,6 +9195,36 @@
       "processed_at": "2026-11-27T08:01:32.975486",
       "title": "Google UNLEASHED Firebase Studio for AI app development (FREE)",
       "channel": "Wes Roth",
+      "status": "success"
+    },
+    "xN2_t4vYS4g": {
+      "processed_at": "2026-11-30T08:00:59.703562",
+      "title": "I spent 500 hours in ChatGPT, here’s what I learned",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "xKoam2fDIrg": {
+      "processed_at": "2026-11-30T08:01:08.671515",
+      "title": "Google Keeps On Winning In AI - INSANE Veo2 AI Video Workflow + News",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "dIwBMXV33n0": {
+      "processed_at": "2026-11-30T08:01:19.760649",
+      "title": "Google Agentspace JUST WON the AI Game...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "HzccUP87u6s": {
+      "processed_at": "2026-11-30T08:01:26.168960",
+      "title": "Meta is in BIG Trouble with Llama 4 💻🦙",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "eD5SUj5qqgI": {
+      "processed_at": "2026-11-30T08:01:34.368903",
+      "title": "Browser MCP with Cursor: Automate Tasks and Testing",
+      "channel": "All About AI",
       "status": "success"
     }
   }
