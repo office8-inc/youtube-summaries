@@ -1317,7 +1317,12 @@
     "xKoam2fDIrg",
     "dIwBMXV33n0",
     "HzccUP87u6s",
-    "eD5SUj5qqgI"
+    "eD5SUj5qqgI",
+    "JlF6prIdOXU",
+    "lNqw1fSodDg",
+    "hW-DwhEY8FA",
+    "jw0YL_Vc8_c",
+    "hVZ83bGAK8Q"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9225,6 +9230,36 @@
       "processed_at": "2026-11-30T08:01:34.368903",
       "title": "Browser MCP with Cursor: Automate Tasks and Testing",
       "channel": "All About AI",
+      "status": "success"
+    },
+    "JlF6prIdOXU": {
+      "processed_at": "2026-12-01T08:01:01.919745",
+      "title": "What 3,000 hours of AI coding looks like",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "lNqw1fSodDg": {
+      "processed_at": "2026-12-01T08:01:09.700537",
+      "title": "The Biggest Game in the World crashed for 73 hours",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "hW-DwhEY8FA": {
+      "processed_at": "2026-12-01T08:01:17.860336",
+      "title": "Anthropic just triggered an EMERGENCY panel...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "jw0YL_Vc8_c": {
+      "processed_at": "2026-12-01T08:01:27.304759",
+      "title": "Vibe Coding Speed Run: Wii Bowling - 58:45 NEW WR!",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "hVZ83bGAK8Q": {
+      "processed_at": "2026-12-01T08:01:36.470878",
+      "title": "Experts Warn: AI Takeover by 2027...",
+      "channel": "Wes Roth",
       "status": "success"
     }
   }
