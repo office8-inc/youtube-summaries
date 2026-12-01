@@ -1322,7 +1322,12 @@
     "lNqw1fSodDg",
     "hW-DwhEY8FA",
     "jw0YL_Vc8_c",
-    "hVZ83bGAK8Q"
+    "hVZ83bGAK8Q",
+    "OVh2T6j4AiQ",
+    "q_iBoUM_6gw",
+    "Dv-goT8oMMw",
+    "jwE6_ujYcPw",
+    "jETQo6XKRSE"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9260,6 +9265,36 @@
       "processed_at": "2026-12-01T08:01:36.470878",
       "title": "Experts Warn: AI Takeover by 2027...",
       "channel": "Wes Roth",
+      "status": "success"
+    },
+    "OVh2T6j4AiQ": {
+      "processed_at": "2026-12-02T08:00:58.644897",
+      "title": "DHH: The Most Controversial Developer Alive",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "q_iBoUM_6gw": {
+      "processed_at": "2026-12-02T08:01:04.960099",
+      "title": "Can AI Predict The Future and Beat The Prediction Markets? - Week 3",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "Dv-goT8oMMw": {
+      "processed_at": "2026-12-02T08:01:11.534411",
+      "title": "Build Anything with Llama 4, Here's How",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "jwE6_ujYcPw": {
+      "processed_at": "2026-12-02T08:01:20.407877",
+      "title": "Llama 4 Meta's \"NEARLY INFINITE\" Context Window... (also Reasoning?)",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "jETQo6XKRSE": {
+      "processed_at": "2026-12-02T08:01:27.948426",
+      "title": "How I Made YouTube a $5M Lead Generation Machine (12 Key Lessons)",
+      "channel": "Liam Ottley",
       "status": "success"
     }
   }
