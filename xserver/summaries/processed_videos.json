@@ -1327,7 +1327,12 @@
     "q_iBoUM_6gw",
     "Dv-goT8oMMw",
     "jwE6_ujYcPw",
-    "jETQo6XKRSE"
+    "jETQo6XKRSE",
+    "-oHGYJq9Hz0",
+    "2xV6XYrsVYw",
+    "VnwbsGvUmZA",
+    "lhjgj45x66Y",
+    "wyKtHjGsmIM"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9295,6 +9300,36 @@
       "processed_at": "2026-12-02T08:01:27.948426",
       "title": "How I Made YouTube a $5M Lead Generation Machine (12 Key Lessons)",
       "channel": "Liam Ottley",
+      "status": "success"
+    },
+    "-oHGYJq9Hz0": {
+      "processed_at": "2026-12-03T08:01:01.788203",
+      "title": "He Stopped Using AI & Had His Best Month Ever",
+      "channel": "Liam Ottley",
+      "status": "success"
+    },
+    "2xV6XYrsVYw": {
+      "processed_at": "2026-12-03T08:01:13.320263",
+      "title": "Build MCP Servers in Minutes with Databutton: Here's How",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "VnwbsGvUmZA": {
+      "processed_at": "2026-12-03T08:01:23.096730",
+      "title": "Swarms of AI Agents JUST Got Unleashed...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "lhjgj45x66Y": {
+      "processed_at": "2026-12-03T08:01:32.397284",
+      "title": "Google Refused to Add this Feature So I Did It Myself",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "wyKtHjGsmIM": {
+      "processed_at": "2026-12-03T08:01:43.344466",
+      "title": "“ok but I want AI agents for my specific use case” - Here’s how",
+      "channel": "David Ondrej",
       "status": "success"
     }
   }
