@@ -1332,7 +1332,12 @@
     "2xV6XYrsVYw",
     "VnwbsGvUmZA",
     "lhjgj45x66Y",
-    "wyKtHjGsmIM"
+    "wyKtHjGsmIM",
+    "LkeMENzR9Kk",
+    "ZVJw5jqi8pQ",
+    "SeQU2LNQ5ig",
+    "3Re64c90ZnM",
+    "Rcwfj18d8n8"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9330,6 +9335,36 @@
       "processed_at": "2026-12-03T08:01:43.344466",
       "title": "“ok but I want AI agents for my specific use case” - Here’s how",
       "channel": "David Ondrej",
+      "status": "success"
+    },
+    "LkeMENzR9Kk": {
+      "processed_at": "2026-12-04T08:01:02.052543",
+      "title": "How MS Paint Almost Died",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "ZVJw5jqi8pQ": {
+      "processed_at": "2026-12-04T08:01:10.065386",
+      "title": "Leopold Aschenbrenner’s CRAZY 2027 AI Predictions Tested",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "SeQU2LNQ5ig": {
+      "processed_at": "2026-12-04T08:01:19.494827",
+      "title": "OpenAI's Autonomous AI Research Benchmark",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "3Re64c90ZnM": {
+      "processed_at": "2026-12-04T08:01:27.902215",
+      "title": "This Python Package is Incredible 🐍",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "Rcwfj18d8n8": {
+      "processed_at": "2026-12-04T08:01:36.562886",
+      "title": "AI Video is getting UNREAL... (GEN 4)",
+      "channel": "Wes Roth",
       "status": "success"
     }
   }
