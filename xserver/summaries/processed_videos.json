@@ -1337,7 +1337,12 @@
     "ZVJw5jqi8pQ",
     "SeQU2LNQ5ig",
     "3Re64c90ZnM",
-    "Rcwfj18d8n8"
+    "Rcwfj18d8n8",
+    "qGolOV98oS0",
+    "msXogBYCXlA",
+    "i70LfKB6TqU",
+    "MKQle4x-UVc",
+    "VM-UBi7WgSY"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9365,6 +9370,37 @@
       "processed_at": "2026-12-04T08:01:36.562886",
       "title": "AI Video is getting UNREAL... (GEN 4)",
       "channel": "Wes Roth",
+      "status": "success"
+    },
+    "qGolOV98oS0": {
+      "processed_at": "2026-12-07T08:04:16.291702",
+      "title": "Build a MCP Client with Gemini 2.5 Pro: Here's How",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "msXogBYCXlA": {
+      "processed_at": "2026-12-07T08:04:45.046045",
+      "title": "INSANE WORKFLOW: Turn Your Drawing Into 1 Minute Videos - GPT4o Image + Kling AI",
+      "channel": "All About AI",
+      "status": "failed",
+      "error": "字幕を取得できませんでした"
+    },
+    "i70LfKB6TqU": {
+      "processed_at": "2026-12-07T08:04:55.020098",
+      "title": "How Elite AI Agencies Build Prompts - The PDER Process",
+      "channel": "Liam Ottley",
+      "status": "success"
+    },
+    "MKQle4x-UVc": {
+      "processed_at": "2026-12-07T08:05:06.401301",
+      "title": "Building an AI Startup in Swiss Alps (week in the life)",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "VM-UBi7WgSY": {
+      "processed_at": "2026-12-07T08:05:16.950020",
+      "title": "Building MCP Webstores for AI Agents - A Million Dollar Idea?",
+      "channel": "All About AI",
       "status": "success"
     }
   }
