@@ -1347,7 +1347,12 @@
     "uM1_BbokF6Y",
     "KjEhjA-1fGY",
     "S4LpInHa1Eg",
-    "UD4trWwt0rc"
+    "UD4trWwt0rc",
+    "lZwEsLGBbOw",
+    "xvBzC-o7LcA",
+    "MQ2cgOHlBMM",
+    "sv5FYDlTG3c",
+    "1nkSwqQpKA8"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9435,6 +9440,36 @@
     "UD4trWwt0rc": {
       "processed_at": "2026-12-08T08:01:36.947459",
       "title": "China's \"Weaponized\" Open Source AI and US Tech Collapse...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "lZwEsLGBbOw": {
+      "processed_at": "2026-12-09T08:00:59.336660",
+      "title": "How Fast Can You Parse 1 Terabyte of JSON?",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "xvBzC-o7LcA": {
+      "processed_at": "2026-12-09T08:01:09.348301",
+      "title": "Qwen 4, but 100% uncensored... it's insane",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "MQ2cgOHlBMM": {
+      "processed_at": "2026-12-09T08:01:20.713960",
+      "title": "Ghibli Style ChatGPT Takes Over...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "sv5FYDlTG3c": {
+      "processed_at": "2026-12-09T08:01:32.213382",
+      "title": "Gemini 2.5 Pro is INSANE Good! - MCP Server Build Tutorial",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "1nkSwqQpKA8": {
+      "processed_at": "2026-12-09T08:01:42.276319",
+      "title": "Google JUST WON the Coding Game...",
       "channel": "Wes Roth",
       "status": "success"
     }
