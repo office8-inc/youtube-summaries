@@ -1352,7 +1352,12 @@
     "xvBzC-o7LcA",
     "MQ2cgOHlBMM",
     "sv5FYDlTG3c",
-    "1nkSwqQpKA8"
+    "1nkSwqQpKA8",
+    "apTVeVq24Gs",
+    "u-T9f3k7xoI",
+    "w0H1-b044KY",
+    "JW69tWxLFQU",
+    "2vW2bIlnA7g"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9470,6 +9475,36 @@
     "1nkSwqQpKA8": {
       "processed_at": "2026-12-09T08:01:42.276319",
       "title": "Google JUST WON the Coding Game...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "apTVeVq24Gs": {
+      "processed_at": "2026-12-10T08:00:59.507391",
+      "title": "The Most Famous Cleaning Software had a Backdoor...",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "u-T9f3k7xoI": {
+      "processed_at": "2026-12-10T08:01:08.618846",
+      "title": "AI JUST broke reality...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "w0H1-b044KY": {
+      "processed_at": "2026-12-10T08:01:18.079319",
+      "title": "How to Build & Sell AI Agents: Ultimate Beginner’s Guide",
+      "channel": "Liam Ottley",
+      "status": "success"
+    },
+    "JW69tWxLFQU": {
+      "processed_at": "2026-12-10T08:01:27.141121",
+      "title": "Build Anything with Gemini 2.5 Pro, Here’s How",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "2vW2bIlnA7g": {
+      "processed_at": "2026-12-10T08:01:33.951765",
+      "title": "This new AI image generator changes everything...",
       "channel": "Wes Roth",
       "status": "success"
     }
