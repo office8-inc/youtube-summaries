@@ -1362,7 +1362,12 @@
     "X2VGzVMSjPg",
     "xvqv10NDGS8",
     "TxpqGVi7Cxo",
-    "CycDep25NEc"
+    "CycDep25NEc",
+    "KuKJjWeTKxw",
+    "JDKNy5UnbuU",
+    "OknbZmZR0X8",
+    "tmiuiOwf4ac",
+    "0ItQIrYiUCc"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9541,6 +9546,36 @@
       "processed_at": "2026-12-11T08:01:38.141046",
       "title": "Build Very POWERFUL AI AGENT Pipelines Today: Here`s How",
       "channel": "All About AI",
+      "status": "success"
+    },
+    "KuKJjWeTKxw": {
+      "processed_at": "2026-12-14T08:01:01.648707",
+      "title": "OpenAI's first \"PERSISTENT\" model is here...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "JDKNy5UnbuU": {
+      "processed_at": "2026-12-14T08:01:10.963693",
+      "title": "How to Build an AI-Native Startup in 2027",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "OknbZmZR0X8": {
+      "processed_at": "2026-12-14T08:01:19.073804",
+      "title": "Microsoft bought Skype for 8.5 BILLION… then shut it down",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "tmiuiOwf4ac": {
+      "processed_at": "2026-12-14T08:01:26.123988",
+      "title": "VIBE CODING is Eating the World...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "0ItQIrYiUCc": {
+      "processed_at": "2026-12-14T08:01:37.559684",
+      "title": "Tech With Tim - AGI, Vibe Coding, Building a Startup, Future of Software",
+      "channel": "David Ondrej",
       "status": "success"
     }
   }
