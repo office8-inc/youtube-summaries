@@ -1367,7 +1367,12 @@
     "JDKNy5UnbuU",
     "OknbZmZR0X8",
     "tmiuiOwf4ac",
-    "0ItQIrYiUCc"
+    "0ItQIrYiUCc",
+    "YZ0XbNfqyq0",
+    "NwZ26lxl8wU",
+    "RP098Dfjw8A",
+    "kypgFsYnyEE",
+    "faPSZV5XwyI"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9575,6 +9580,36 @@
     "0ItQIrYiUCc": {
       "processed_at": "2026-12-14T08:01:37.559684",
       "title": "Tech With Tim - AGI, Vibe Coding, Building a Startup, Future of Software",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "YZ0XbNfqyq0": {
+      "processed_at": "2026-12-15T08:01:03.104235",
+      "title": "Vibe Coding a Multiplayer FPS Game | Sharing My Secrets",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "NwZ26lxl8wU": {
+      "processed_at": "2026-12-15T08:01:12.641975",
+      "title": "How Notion Handles 200 BILLION Notes (Without Crashing)",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "RP098Dfjw8A": {
+      "processed_at": "2026-12-15T08:01:19.775023",
+      "title": "Sakana's SHOCKING Paper \"Automated AI Research\"",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "kypgFsYnyEE": {
+      "processed_at": "2026-12-15T08:01:26.807186",
+      "title": "did Google just kill Photoshop?",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "faPSZV5XwyI": {
+      "processed_at": "2026-12-15T08:01:34.278736",
+      "title": "Start Vibe Coding Like a Pro, Here’s How",
       "channel": "David Ondrej",
       "status": "success"
     }
