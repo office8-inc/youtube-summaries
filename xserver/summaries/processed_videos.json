@@ -1372,7 +1372,12 @@
     "NwZ26lxl8wU",
     "RP098Dfjw8A",
     "kypgFsYnyEE",
-    "faPSZV5XwyI"
+    "faPSZV5XwyI",
+    "9Vebs9oBbqs",
+    "z4Jv2PE0wkU",
+    "18UWzTnXLjc",
+    "uq4lOP_s_jQ",
+    "C61wQPwDw_0"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9610,6 +9615,36 @@
     "faPSZV5XwyI": {
       "processed_at": "2026-12-15T08:01:34.278736",
       "title": "Start Vibe Coding Like a Pro, Here’s How",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "9Vebs9oBbqs": {
+      "processed_at": "2026-12-16T08:01:00.711986",
+      "title": "OpenAI's Skydive is WILD...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "z4Jv2PE0wkU": {
+      "processed_at": "2026-12-16T08:01:10.362101",
+      "title": "What is “Vibe Coding”!? 💻 #software #chatgpt #technology #programming #tech #code",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "18UWzTnXLjc": {
+      "processed_at": "2026-12-16T08:01:20.620748",
+      "title": "OpenAI \"Full Code Automation\" Coming This Year...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "uq4lOP_s_jQ": {
+      "processed_at": "2026-12-16T08:01:31.290749",
+      "title": "Claude MCP Workflow: Proof That AI AGENTS Will Change Work Forever?",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "C61wQPwDw_0": {
+      "processed_at": "2026-12-16T08:01:39.193034",
+      "title": "How To Succeed in AI in 2025",
       "channel": "David Ondrej",
       "status": "success"
     }
