@@ -1377,7 +1377,12 @@
     "z4Jv2PE0wkU",
     "18UWzTnXLjc",
     "uq4lOP_s_jQ",
-    "C61wQPwDw_0"
+    "C61wQPwDw_0",
+    "SsPGrs73ySY",
+    "M60AEdBzCA8",
+    "SMUnSUNhGmo",
+    "OXh_kDdLBSo",
+    "nAZdrssHdAA"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9646,6 +9651,36 @@
       "processed_at": "2026-12-16T08:01:39.193034",
       "title": "How To Succeed in AI in 2025",
       "channel": "David Ondrej",
+      "status": "success"
+    },
+    "SsPGrs73ySY": {
+      "processed_at": "2026-12-17T08:01:04.523251",
+      "title": "Fine Tuning a LLM to beat the frontier #ad",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "M60AEdBzCA8": {
+      "processed_at": "2026-12-17T08:01:13.161896",
+      "title": "What It Takes to Build a Successful AI Agency (3 Success Stories)",
+      "channel": "Liam Ottley",
+      "status": "success"
+    },
+    "SMUnSUNhGmo": {
+      "processed_at": "2026-12-17T08:01:20.376478",
+      "title": "MANUS LEAKED! AGI Cancelled...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "OXh_kDdLBSo": {
+      "processed_at": "2026-12-17T08:01:28.026298",
+      "title": "A Look At OpenAI AI Agent Tools + Gemini 2.0 Image Magic",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "nAZdrssHdAA": {
+      "processed_at": "2026-12-17T08:01:35.348159",
+      "title": "OpenAI's new 'secret' model... A Ghost in the Shell?",
+      "channel": "Wes Roth",
       "status": "success"
     }
   }
