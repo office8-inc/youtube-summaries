@@ -1382,7 +1382,12 @@
     "M60AEdBzCA8",
     "SMUnSUNhGmo",
     "OXh_kDdLBSo",
-    "nAZdrssHdAA"
+    "nAZdrssHdAA",
+    "9MCEtMdZNnE",
+    "hkMvZsa8s8g",
+    "gZdKl3qxFuo",
+    "ltjr4LN04dU",
+    "-BDq59Saii4"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9681,6 +9686,36 @@
       "processed_at": "2026-12-17T08:01:35.348159",
       "title": "OpenAI's new 'secret' model... A Ghost in the Shell?",
       "channel": "Wes Roth",
+      "status": "success"
+    },
+    "9MCEtMdZNnE": {
+      "processed_at": "2026-12-18T08:01:00.105382",
+      "title": "Why Microsoft Cut Pinball from Windows",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "hkMvZsa8s8g": {
+      "processed_at": "2026-12-18T08:01:10.714976",
+      "title": "Director just destroyed all other AI agents… it’s insane",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "gZdKl3qxFuo": {
+      "processed_at": "2026-12-18T08:01:17.054511",
+      "title": "Google's Gemini Titanium is WILD...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "ltjr4LN04dU": {
+      "processed_at": "2026-12-18T08:01:26.828724",
+      "title": "TypeScript has SWITCHED to Go Lang 💻 #software #coding #tech #javascript #programming",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "-BDq59Saii4": {
+      "processed_at": "2026-12-18T08:01:35.690884",
+      "title": "Build anything with n8n, here’s how",
+      "channel": "David Ondrej",
       "status": "success"
     }
   }
