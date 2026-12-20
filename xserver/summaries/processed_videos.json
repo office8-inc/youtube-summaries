@@ -1387,7 +1387,12 @@
     "hkMvZsa8s8g",
     "gZdKl3qxFuo",
     "ltjr4LN04dU",
-    "-BDq59Saii4"
+    "-BDq59Saii4",
+    "K2axD5iV1TA",
+    "5bQP44z1Mk0",
+    "teKrzyyaEgU",
+    "pdzxGhlcVao",
+    "gHc08s4tMDw"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9716,6 +9721,37 @@
       "processed_at": "2026-12-18T08:01:35.690884",
       "title": "Build anything with n8n, here’s how",
       "channel": "David Ondrej",
+      "status": "success"
+    },
+    "K2axD5iV1TA": {
+      "processed_at": "2026-12-21T08:01:01.333113",
+      "title": "Model 7 is out of control...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "5bQP44z1Mk0": {
+      "processed_at": "2026-12-21T08:01:08.587974",
+      "title": "The Two Things Every AI-Native Startup Will Need in 2027",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "teKrzyyaEgU": {
+      "processed_at": "2026-12-21T08:01:20.127969",
+      "title": "goodbye.",
+      "channel": "Liam Ottley",
+      "status": "failed",
+      "error": "字幕を取得できませんでした"
+    },
+    "pdzxGhlcVao": {
+      "processed_at": "2026-12-21T08:01:28.566114",
+      "title": "OpenAI's SHOCKING WARNING to AI Labs about \"THOUGHT CONTROL\"",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "gHc08s4tMDw": {
+      "processed_at": "2026-12-21T08:01:39.613796",
+      "title": "[OpenAI Livestream] for devs",
+      "channel": "Wes Roth",
       "status": "success"
     }
   }
