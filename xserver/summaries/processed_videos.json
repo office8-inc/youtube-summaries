@@ -1392,7 +1392,12 @@
     "5bQP44z1Mk0",
     "teKrzyyaEgU",
     "pdzxGhlcVao",
-    "gHc08s4tMDw"
+    "gHc08s4tMDw",
+    "tAy2cxNjCdQ",
+    "1_r8Lr42FxM",
+    "D6jxT0E7tzU",
+    "jYCJV6iYvMk",
+    "AUOnCcaju80"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9752,6 +9757,36 @@
       "processed_at": "2026-12-21T08:01:39.613796",
       "title": "[OpenAI Livestream] for devs",
       "channel": "Wes Roth",
+      "status": "success"
+    },
+    "tAy2cxNjCdQ": {
+      "processed_at": "2026-12-22T08:00:58.869499",
+      "title": "OpenAI's agents didn't want to DIE...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "1_r8Lr42FxM": {
+      "processed_at": "2026-12-22T08:01:06.026014",
+      "title": "Manus AI Agent: Can It Solve My 3 Challenges?",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "D6jxT0E7tzU": {
+      "processed_at": "2026-12-22T08:01:15.143700",
+      "title": "Manus is out of control",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "jYCJV6iYvMk": {
+      "processed_at": "2026-12-22T08:01:22.439426",
+      "title": "Manus AI Agent TESTED | First Impression",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "AUOnCcaju80": {
+      "processed_at": "2026-12-22T08:01:29.647924",
+      "title": "QwQ 32B - the AI model that changes everything",
+      "channel": "David Ondrej",
       "status": "success"
     }
   }
