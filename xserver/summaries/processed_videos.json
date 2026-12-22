@@ -1397,7 +1397,12 @@
     "1_r8Lr42FxM",
     "D6jxT0E7tzU",
     "jYCJV6iYvMk",
-    "AUOnCcaju80"
+    "AUOnCcaju80",
+    "s4LzZfC8rUk",
+    "uBql_pSw8q8",
+    "CFo1iTd_Cc8",
+    "IhBuz-cnSNE",
+    "E-YXH8Pz0I0"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9787,6 +9792,36 @@
       "processed_at": "2026-12-22T08:01:29.647924",
       "title": "QwQ 32B - the AI model that changes everything",
       "channel": "David Ondrej",
+      "status": "success"
+    },
+    "s4LzZfC8rUk": {
+      "processed_at": "2026-12-23T08:01:05.569073",
+      "title": "It Took Claude 500,000,000 Steps to Walk",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "uBql_pSw8q8": {
+      "processed_at": "2026-12-23T08:01:13.253991",
+      "title": "here's how to remove ALL guardrails...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "CFo1iTd_Cc8": {
+      "processed_at": "2026-12-23T08:01:22.268707",
+      "title": "China Releases WORLD'S FIRST AUTONOMOUS AI Agent... Open Source | Manus",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "IhBuz-cnSNE": {
+      "processed_at": "2026-12-23T08:01:33.406111",
+      "title": "Superintelligence, World War 3 and AI | Ex-Google CEO's Shocking Warning",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "E-YXH8Pz0I0": {
+      "processed_at": "2026-12-23T08:01:42.424339",
+      "title": "Mistral OCR - The World’s Best Document Understanding Model?",
+      "channel": "All About AI",
       "status": "success"
     }
   }
