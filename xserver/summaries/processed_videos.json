@@ -1402,7 +1402,12 @@
     "uBql_pSw8q8",
     "CFo1iTd_Cc8",
     "IhBuz-cnSNE",
-    "E-YXH8Pz0I0"
+    "E-YXH8Pz0I0",
+    "dsYsX2FY63w",
+    "MMyjN8Kg04Y",
+    "HDEpjTvO5PQ",
+    "TQsP_PlCY1I",
+    "qsdikjJmg08"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9821,6 +9826,36 @@
     "E-YXH8Pz0I0": {
       "processed_at": "2026-12-23T08:01:42.424339",
       "title": "Mistral OCR - The World’s Best Document Understanding Model?",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "dsYsX2FY63w": {
+      "processed_at": "2026-12-24T08:01:04.666257",
+      "title": "4 boring things I automate with AI #ad",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "MMyjN8Kg04Y": {
+      "processed_at": "2026-12-24T08:01:14.173058",
+      "title": "I'M HIRING (+ $10,000 REWARD)",
+      "channel": "Liam Ottley",
+      "status": "success"
+    },
+    "HDEpjTvO5PQ": {
+      "processed_at": "2026-12-24T08:01:22.713393",
+      "title": "OpenAI's \"Plot\" to REPLACE Coders, PHDs etc for $20,000 per Month...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "TQsP_PlCY1I": {
+      "processed_at": "2026-12-24T08:01:31.271145",
+      "title": "Build Anything with MCP Agents, Here’s How",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "qsdikjJmg08": {
+      "processed_at": "2026-12-24T08:01:40.462569",
+      "title": "Claude Code + MCP Servers = INSANE Powerful Workflows!",
       "channel": "All About AI",
       "status": "success"
     }
