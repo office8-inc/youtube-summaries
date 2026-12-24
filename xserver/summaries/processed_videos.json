@@ -1407,7 +1407,12 @@
     "MMyjN8Kg04Y",
     "HDEpjTvO5PQ",
     "TQsP_PlCY1I",
-    "qsdikjJmg08"
+    "qsdikjJmg08",
+    "VH14v0Qa9zM",
+    "Jis_xny300Y",
+    "rBKRTtV6en0",
+    "zbjdmesAOO4",
+    "WhSTRVN7Gpk"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9857,6 +9862,36 @@
       "processed_at": "2026-12-24T08:01:40.462569",
       "title": "Claude Code + MCP Servers = INSANE Powerful Workflows!",
       "channel": "All About AI",
+      "status": "success"
+    },
+    "VH14v0Qa9zM": {
+      "processed_at": "2026-12-25T08:01:02.570483",
+      "title": "30 AI Predictions for 2027: The Point of No Return",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "Jis_xny300Y": {
+      "processed_at": "2026-12-25T08:01:09.171424",
+      "title": "The only abliterated AI model you'll ever need",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "rBKRTtV6en0": {
+      "processed_at": "2026-12-25T08:01:18.137395",
+      "title": "What is Edge Computing? (In 1 minute) #software #coding #programming #tech #technology #code",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "zbjdmesAOO4": {
+      "processed_at": "2026-12-25T08:01:27.027309",
+      "title": "Voice AI is getting TOO real...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "WhSTRVN7Gpk": {
+      "processed_at": "2026-12-25T08:01:37.874781",
+      "title": "Who will win the AI race?",
+      "channel": "David Ondrej",
       "status": "success"
     }
   }
