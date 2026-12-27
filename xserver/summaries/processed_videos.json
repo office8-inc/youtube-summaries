@@ -1412,7 +1412,12 @@
     "Jis_xny300Y",
     "rBKRTtV6en0",
     "zbjdmesAOO4",
-    "WhSTRVN7Gpk"
+    "WhSTRVN7Gpk",
+    "Pk8Ix_4xUWI",
+    "GWd-uN-Ry8k",
+    "sJUOVEb4ALk",
+    "CZeot5H7Ilk",
+    "bLF4ZcNhiZs"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9891,6 +9896,36 @@
     "WhSTRVN7Gpk": {
       "processed_at": "2026-12-25T08:01:37.874781",
       "title": "Who will win the AI race?",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "Pk8Ix_4xUWI": {
+      "processed_at": "2026-12-28T08:01:00.624443",
+      "title": "Ex-YC partner reveals what to build in 2027",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "GWd-uN-Ry8k": {
+      "processed_at": "2026-12-28T08:01:11.142951",
+      "title": "Which AI agent is the best?",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "sJUOVEb4ALk": {
+      "processed_at": "2026-12-28T08:01:20.066474",
+      "title": "One-Shot King Claude 3.7: Can We PRINT Profitable AI Apps?",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "CZeot5H7Ilk": {
+      "processed_at": "2026-12-28T08:01:30.741516",
+      "title": "Deepseek R2 and Wan 2.1 | Open Source DESTROYS *everyone*",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "bLF4ZcNhiZs": {
+      "processed_at": "2026-12-28T08:01:41.881138",
+      "title": "I spent $500 on ChatGPT 4.5, here’s what I learned",
       "channel": "David Ondrej",
       "status": "success"
     }
