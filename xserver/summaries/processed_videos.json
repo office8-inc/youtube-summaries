@@ -1417,7 +1417,12 @@
     "GWd-uN-Ry8k",
     "sJUOVEb4ALk",
     "CZeot5H7Ilk",
-    "bLF4ZcNhiZs"
+    "bLF4ZcNhiZs",
+    "Z4VF2JsL-GU",
+    "kkZ4-xY7oyU",
+    "AoI4BO9bKrY",
+    "KzxQEFH9uAY",
+    "k3CJB_az3_M"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9927,6 +9932,36 @@
       "processed_at": "2026-12-28T08:01:41.881138",
       "title": "I spent $500 on ChatGPT 4.5, here’s what I learned",
       "channel": "David Ondrej",
+      "status": "success"
+    },
+    "Z4VF2JsL-GU": {
+      "processed_at": "2026-12-29T08:01:05.020063",
+      "title": "Anthropic can't track Claude anymore...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "kkZ4-xY7oyU": {
+      "processed_at": "2026-12-29T08:01:13.556980",
+      "title": "GPT-4.5 Fails. AGI Cancelled. It's all over...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "AoI4BO9bKrY": {
+      "processed_at": "2026-12-29T08:01:24.748396",
+      "title": "OpenAI GPT 4.5: What Should We Use This Model For? - TESTED",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "KzxQEFH9uAY": {
+      "processed_at": "2026-12-29T08:01:33.956651",
+      "title": "[OpenAI Livestream] ...GPT-4.5? (maybe)",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "k3CJB_az3_M": {
+      "processed_at": "2026-12-29T08:01:43.808390",
+      "title": "Why Programmers HATE Email 💻✉️ #software #coding #technology #developer #tech",
+      "channel": "Coding with Lewis",
       "status": "success"
     }
   }
