@@ -1422,7 +1422,12 @@
     "kkZ4-xY7oyU",
     "AoI4BO9bKrY",
     "KzxQEFH9uAY",
-    "k3CJB_az3_M"
+    "k3CJB_az3_M",
+    "JQvrfaQuEeE",
+    "6hoknD2E4n8",
+    "Xqh9nop339c",
+    "OYEGLKiSZbY",
+    "yOYZ9heWHWs"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9962,6 +9967,36 @@
       "processed_at": "2026-12-29T08:01:43.808390",
       "title": "Why Programmers HATE Email 💻✉️ #software #coding #technology #developer #tech",
       "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "JQvrfaQuEeE": {
+      "processed_at": "2026-12-30T08:00:53.328447",
+      "title": "Gmail killed them all",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "6hoknD2E4n8": {
+      "processed_at": "2026-12-30T08:01:02.741545",
+      "title": "Was it luck or skill that Anthropic won at coding?",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "Xqh9nop339c": {
+      "processed_at": "2026-12-30T08:01:11.592227",
+      "title": "Sam Altman's advice to not get killed by AI labs",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "OYEGLKiSZbY": {
+      "processed_at": "2026-12-30T08:01:19.530320",
+      "title": "Society brainwashed you to be a worker",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "yOYZ9heWHWs": {
+      "processed_at": "2026-12-30T08:01:26.924213",
+      "title": "Anthropic just got CAUGHT red handed...",
+      "channel": "Wes Roth",
       "status": "success"
     }
   }
