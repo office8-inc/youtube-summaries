@@ -1427,7 +1427,12 @@
     "6hoknD2E4n8",
     "Xqh9nop339c",
     "OYEGLKiSZbY",
-    "yOYZ9heWHWs"
+    "yOYZ9heWHWs",
+    "Gzyg3Sex-wI",
+    "fASUi9g2LrM",
+    "HJTLXky5NB4",
+    "27h_YFMRHdI",
+    "nawYK1_mJ4g"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -9996,6 +10001,36 @@
     "yOYZ9heWHWs": {
       "processed_at": "2026-12-30T08:01:26.924213",
       "title": "Anthropic just got CAUGHT red handed...",
+      "channel": "Wes Roth",
+      "status": "success"
+    },
+    "Gzyg3Sex-wI": {
+      "processed_at": "2026-12-31T08:00:56.013134",
+      "title": "Who cares what investors think?",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "fASUi9g2LrM": {
+      "processed_at": "2026-12-31T08:01:03.928719",
+      "title": "Which AI would you save?",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "HJTLXky5NB4": {
+      "processed_at": "2026-12-31T08:01:11.958693",
+      "title": "Is he right about Europe?",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "27h_YFMRHdI": {
+      "processed_at": "2026-12-31T08:01:23.407967",
+      "title": "Was it worth it?",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "nawYK1_mJ4g": {
+      "processed_at": "2026-12-31T08:01:33.985716",
+      "title": "did someone just STEAL Gemini 4...?",
       "channel": "Wes Roth",
       "status": "success"
     }
