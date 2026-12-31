@@ -1432,7 +1432,12 @@
     "fASUi9g2LrM",
     "HJTLXky5NB4",
     "27h_YFMRHdI",
-    "nawYK1_mJ4g"
+    "nawYK1_mJ4g",
+    "LNtXWEw6_Ko",
+    "Xx90QROHW2I",
+    "fv_MPosiINw",
+    "xiYSbWh1Tmk",
+    "HBmBmnmoLOk"
   ],
   "details": {
     "uOEengY4Da4": {
@@ -10032,6 +10037,36 @@
       "processed_at": "2026-12-31T08:01:33.985716",
       "title": "did someone just STEAL Gemini 4...?",
       "channel": "Wes Roth",
+      "status": "success"
+    },
+    "LNtXWEw6_Ko": {
+      "processed_at": "2027-01-01T08:01:02.223911",
+      "title": "My Top 5 Open-Weight AI Models of 2026",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "Xx90QROHW2I": {
+      "processed_at": "2027-01-01T08:01:09.038340",
+      "title": "Rate my AI setup",
+      "channel": "David Ondrej",
+      "status": "success"
+    },
+    "fv_MPosiINw": {
+      "processed_at": "2027-01-01T08:01:17.381425",
+      "title": "How Discord Handled the Worlds Largest Server",
+      "channel": "Coding with Lewis",
+      "status": "success"
+    },
+    "xiYSbWh1Tmk": {
+      "processed_at": "2027-01-01T08:01:27.091610",
+      "title": "Claude Code: The Best Coding AI Agent? - First Impression",
+      "channel": "All About AI",
+      "status": "success"
+    },
+    "HBmBmnmoLOk": {
+      "processed_at": "2027-01-01T08:01:36.211103",
+      "title": "16 Insane AI Lead Generation Systems for 2025 (with PROOF!)",
+      "channel": "Liam Ottley",
       "status": "success"
     }
   }
